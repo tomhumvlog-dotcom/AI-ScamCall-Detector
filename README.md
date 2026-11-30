@@ -113,10 +113,15 @@ Dự án xây dựng bộ dữ liệu mô phỏng tiếng Việt gồm **~2.500 
 │       ├── java/vn/ai/scamcalldetector/  # Mã nguồn Android Kotlin
 │       └── res/layout/                   # Giao diện Android XML
 ├── build.gradle.kts
+├── configs/                              # Cấu hình thí nghiệm và seed
+├── data/                                 # Hướng dẫn dữ liệu, raw/processed bị ignore
+├── notebooks/                            # Notebook phân tích/thử nghiệm
+├── reports/                              # Báo cáo và kết quả sinh ra
+├── src/scamcall_training/                # Mã nguồn pipeline Python
+├── tests/                                # Kiểm thử Python
+├── requirements.txt
+├── pyproject.toml
 ├── settings.gradle.kts
-├── training/
-│   ├── data/                             # Hướng dẫn và dữ liệu nghiên cứu
-│   └── src/scamcall_training/            # Mã nguồn pipeline Python
 ├── .gitignore
 └── gradle.properties
 ```
@@ -132,7 +137,7 @@ Các tệp model và dữ liệu hội thoại không được tạo sẵn trong
 * **Android Studio** (khuyến nghị bản mới nhất kèm Android SDK, NDK, CMake)
 * **JDK 17** và **Android Gradle Plugin** (được quản lý qua Android Studio/Gradle)
 * Thiết bị Android thật hoặc máy ảo (Emulator) chạy **Android 11 (API 30) trở lên**
-* **Python 3.9+** (nếu chạy pipeline huấn luyện và xuất mô hình ONNX)
+* **Python 3.9–3.12** (nếu chạy pipeline huấn luyện và xuất mô hình ONNX)
 
 ### Các bước cài đặt
 
@@ -158,13 +163,40 @@ Các tệp model và dữ liệu hội thoại không được tạo sẵn trong
 5. **Chuẩn bị môi trường pipeline Python (tùy chọn):**
 
    ```bash
-   cd training
-   python -m pip install -e .
+   python -m venv .venv
+   # Windows PowerShell:
+   .venv\Scripts\Activate.ps1
+   # macOS/Linux:
+   # source .venv/bin/activate
+   python -m pip install -r requirements.txt
+   python -m pip install --no-deps -e .
    ```
 
-   Bước cài đặt này chỉ cài package bộ khung; các dependencies huấn luyện như PyTorch và Transformers sẽ được bổ sung khi pipeline tương ứng được triển khai.
+   Lệnh này cài các dependencies đã pin và package Python trong `src/`.
 
-6. **Cấp quyền trên ứng dụng (sau khi tích hợp dịch vụ Android):**
+6. **Tái lập seed khi chạy pipeline:**
+
+   Gọi `seed_everything()` trước khi tạo dữ liệu ngẫu nhiên hoặc khởi tạo model:
+
+   ```python
+   from pathlib import Path
+
+   import yaml
+
+   from scamcall_training import seed_everything
+
+   config = yaml.safe_load(Path("configs/default.yaml").read_text(encoding="utf-8"))
+   seed_everything(config["seed"])
+   ```
+
+   Seed mặc định là `42`; helper cũng bật các phép toán deterministic của PyTorch.
+   Để tái lập tuyệt đối, cần giữ nhất quán phiên bản thư viện, phần cứng và backend.
+   Nếu cần ổn định thứ tự duyệt hash, đặt `PYTHONHASHSEED=42` trước khi khởi chạy
+   Python vì giá trị này được đọc lúc interpreter khởi động.
+
+   Chạy kiểm thử pipeline bằng `python -m unittest discover -s tests -v`.
+
+7. **Cấp quyền trên ứng dụng (sau khi tích hợp dịch vụ Android):**
 
    * Tích hợp `CallScreeningService` trước khi yêu cầu quyền **Ứng dụng sàng lọc cuộc gọi (`ROLE_CALL_SCREENING`)**.
    * Tích hợp tính năng thu âm hợp lệ trước khi yêu cầu quyền **Micro (`RECORD_AUDIO`)**.
