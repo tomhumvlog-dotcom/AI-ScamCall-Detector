@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI ScamCall Detector</string>
+    <string name="dashboard_title">Bảo vệ cuộc gọi</string>
+    <string name="dashboard_description">Bộ khung giao diện Kotlin đã sẵn sàng. Tính năng sàng lọc cuộc gọi và phân tích AI chưa được tích hợp.</string>
+    <string name="protection_status">Trạng thái bảo vệ\nChưa kết nối CallScreeningService</string>
+    <string name="ai_status">Phân tích AI trên thiết bị\nCần tích hợp model ONNX và pipeline suy luận</string>
+</resources>

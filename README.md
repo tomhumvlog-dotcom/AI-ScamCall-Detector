@@ -49,7 +49,7 @@ flowchart TD
         RF["Risk Fusion: R = w1·R_metadata + w2·R_content + w3·R_behavior<br/>(Xử lý cả trường hợp khuyết âm thanh / chỉ có Metadata)"]
     end
 
-    subgraph L5 ["Layer 5: Flutter UI (Dart)"]
+    subgraph L5 ["Layer 5: Android UI (Kotlin)"]
         direction LR
         UI["Dashboard | Kiểm thử AI | Cảnh báo Real-time | Lịch sử cục bộ"]
     end
@@ -62,7 +62,7 @@ flowchart TD
     MR -- "R_metadata" --> RF
     NLP -- "R_content & 8 nhãn R_behavior" --> RF
 
-    RF <-- "Platform Channel (Kết quả & Cảnh báo)" --> UI
+    RF -- "Kết quả & Cảnh báo" --> UI
     RF -- "Lưu kết quả quét" --> DB
 ```
 
@@ -99,17 +99,38 @@ Dự án xây dựng bộ dữ liệu mô phỏng tiếng Việt gồm **~2.500 
 
 ## Công nghệ sử dụng (Tech Stack)
 
-* **Mobile UI:** Flutter, Dart (Material 3)
-* **Android Native:** Kotlin, Android SDK (API 30+), `CallScreeningService`, `AudioRecord`, Room Database
+* **Ứng dụng Android:** Kotlin, Android SDK (API 30+), giao diện Android native, `CallScreeningService`, `AudioRecord`, Room Database
 * **AI Training & Optimization:** Python, PyTorch, Hugging Face Transformers (`PhoBERT`), ONNX, INT8 Quantization
 * **On-device Inference:** ONNX Runtime Mobile, Sherpa-ONNX, Silero VAD
+
+## Cấu trúc dự án (Project Structure)
+
+```text
+.
+├── app/
+│   └── src/main/
+│       ├── assets/models/                # Đặt các model ONNX/ASR tại đây
+│       ├── java/vn/ai/scamcalldetector/  # Mã nguồn Android Kotlin
+│       └── res/layout/                   # Giao diện Android XML
+├── build.gradle.kts
+├── settings.gradle.kts
+├── training/
+│   ├── data/                             # Hướng dẫn và dữ liệu nghiên cứu
+│   └── src/scamcall_training/            # Mã nguồn pipeline Python
+├── .gitignore
+└── gradle.properties
+```
+
+Ứng dụng Android Kotlin hiện là bộ khung giao diện; dịch vụ sàng lọc cuộc gọi,
+database và suy luận AI cần được triển khai trước khi các tính năng phát hiện hoạt động.
+Các tệp model và dữ liệu hội thoại không được tạo sẵn trong repository.
 
 ## Hướng dẫn cài đặt & Chạy thử (Getting Started)
 
 ### Yêu cầu môi trường
 
 * **Android Studio** (khuyến nghị bản mới nhất kèm Android SDK, NDK, CMake)
-* **Flutter SDK** (phiên bản Stable 3.x+)
+* **JDK 17** và **Android Gradle Plugin** (được quản lý qua Android Studio/Gradle)
 * Thiết bị Android thật hoặc máy ảo (Emulator) chạy **Android 11 (API 30) trở lên**
 * **Python 3.9+** (nếu chạy pipeline huấn luyện và xuất mô hình ONNX)
 
@@ -122,28 +143,32 @@ Dự án xây dựng bộ dữ liệu mô phỏng tiếng Việt gồm **~2.500 
    cd AI-ScamCall-Detector
    ```
 
-2. **Chuẩn bị mô hình ONNX (Nếu build từ đầu):**
+2. **Mở dự án Android:**
 
-   * Đặt các file mô hình đã xuất (`phobert_scam_int8.onnx`, `silero_vad.onnx`, và bộ model ASR `sherpa-onnx-vi`) vào thư mục `android/app/src/main/assets/models/`.
+   Mở repository trong Android Studio, chờ Gradle Sync hoàn tất và chọn thiết bị Android API 30+.
 
-3. **Cài đặt dependencies cho Flutter:**
+3. **Chuẩn bị mô hình ONNX (nếu đã có model):**
 
-   ```bash
-   flutter pub get
-   ```
+   * Đặt các file mô hình đã xuất (`phobert_scam_int8.onnx`, `silero_vad.onnx`, và bộ model ASR `sherpa-onnx-vi`) vào thư mục `app/src/main/assets/models/`.
 
 4. **Chạy ứng dụng trên thiết bị:**
 
+   Chọn cấu hình `app` trong Android Studio và nhấn **Run**.
+
+5. **Chuẩn bị môi trường pipeline Python (tùy chọn):**
+
    ```bash
-   flutter run
+   cd training
+   python -m pip install -e .
    ```
 
-   *(Hoặc mở thư mục dự án bằng Android Studio, chọn thiết bị/Emulator API 30+ và nhấn **Run**).*
+   Bước cài đặt này chỉ cài package bộ khung; các dependencies huấn luyện như PyTorch và Transformers sẽ được bổ sung khi pipeline tương ứng được triển khai.
 
-5. **Cấp quyền trên ứng dụng:**
+6. **Cấp quyền trên ứng dụng (sau khi tích hợp dịch vụ Android):**
 
-   * Mở tab **Bảo vệ** trong ứng dụng và cấp quyền **Ứng dụng sàng lọc cuộc gọi (`ROLE_CALL_SCREENING`)** để kích hoạt kiểm tra metadata cuộc gọi đến.
-   * Cấp quyền **Micro (`RECORD_AUDIO`)** khi sử dụng tính năng kiểm thử phân tích hội thoại trực tiếp.
+   * Tích hợp `CallScreeningService` trước khi yêu cầu quyền **Ứng dụng sàng lọc cuộc gọi (`ROLE_CALL_SCREENING`)**.
+   * Tích hợp tính năng thu âm hợp lệ trước khi yêu cầu quyền **Micro (`RECORD_AUDIO`)**.
+   * Bộ khung hiện tại chưa có màn hình cấp quyền hoặc các dịch vụ trên.
 
 ## Giới hạn kỹ thuật & Lưu ý sử dụng
 
@@ -155,7 +180,7 @@ Dự án xây dựng bộ dữ liệu mô phỏng tiếng Việt gồm **~2.500 
 
 Đồ án tốt nghiệp — Nhóm phát triển **AI ScamCall Detector**:
 
-* **Thành viên 1:** Kiến trúc hệ thống, Android Native (`CallScreeningService`, `AudioRecord`) & Flutter UI
+* **Thành viên 1:** Kiến trúc hệ thống, Android Native (`CallScreeningService`, `AudioRecord`) & giao diện Kotlin
 * **Thành viên 2:** Xử lý tín hiệu tiếng nói (VAD/ASR), Huấn luyện NLP (`PhoBERT`), Risk Fusion & Tối ưu ONNX
 * **Thành viên 3:** Khảo sát nghiệp vụ, Xây dựng & Gán nhãn bộ dữ liệu (2.500 mẫu), Kiểm thử (QA)
 

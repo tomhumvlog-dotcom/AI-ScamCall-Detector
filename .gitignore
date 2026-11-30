@@ -1,0 +1,12 @@
+# Android / Gradle
+.gradle/
+local.properties
+**/build/
+*.iml
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
