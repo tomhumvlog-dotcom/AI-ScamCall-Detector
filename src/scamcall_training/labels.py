@@ -1,4 +1,4 @@
-"""Canonical classification labels used by the project."""
+"""Canonical classification labels used by the project..."""
 
 RISK_LABELS = ("Non-scam", "Suspicious", "Scam")
 
