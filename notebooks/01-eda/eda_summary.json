@@ -1,0 +1,36 @@
+{
+    "total_harmonized_samples": 22837,
+    "class_distribution": {
+        "Scam": 4148,
+        "Non-scam": 18689
+    },
+    "source_distribution": {
+        "TeleAntiFraud": 9011,
+        "DailyDialog": 12226,
+        "BothBosu": 1600
+    },
+    "hard_negatives_count": 2960,
+    "statistics_by_source": {
+        "BothBosu": {
+            "total_samples": 1600,
+            "avg_turns": 1.0,
+            "max_turns": 1,
+            "avg_words": 527.66,
+            "max_words": 2218
+        },
+        "DailyDialog": {
+            "total_samples": 13118,
+            "avg_turns": 7.85,
+            "max_turns": 35,
+            "avg_words": 88.1,
+            "max_words": 774
+        },
+        "TeleAntiFraud": {
+            "total_samples": 14364,
+            "avg_turns": 10.92,
+            "max_turns": 34,
+            "avg_words": 32.77,
+            "max_words": 102
+        }
+    }
+}
