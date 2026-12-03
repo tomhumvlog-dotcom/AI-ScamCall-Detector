@@ -1,0 +1,21 @@
+{
+  "expected_samples": 1200,
+  "source_records": 1200,
+  "translation_records": 1200,
+  "source_duplicate_ids": 0,
+  "result_duplicate_ids": 0,
+  "unique_result_ids": 1200,
+  "missing_samples": 0,
+  "unexpected_samples": 0,
+  "invalid_json_lines": 0,
+  "pass": 1154,
+  "review": 46,
+  "structural_pass": 1200,
+  "turn_integrity_pass": 1200,
+  "speaker_integrity_pass": 1200,
+  "placeholder_integrity_pass": 1200,
+  "empty_turn_conversations": 0,
+  "source_pii_candidates": 34,
+  "translated_pii_candidates": 42,
+  "overlength_conversations": 0
+}

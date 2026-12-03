@@ -1,0 +1,204 @@
+﻿sample_id,source_type,audit_status,issues,source_masked_text,translated_text
+bothbosu_490,BothBosu,PASS,[],"Hello.
+Hello, this is Karen from United Credit Services. How are you today, Ms. Johnson? I'm calling to inform you that our system has detected an overpayment of $427.89 on your account. We're happy to inform you that you're eligible for a refund. Is this a good time to discuss the details?
+Who says I'm Ms. Johnson? And how did you get my number? What's United Credit Services doing with my account information?
+I apologize for the mistake, ma'am. I must have misread the information on our system. Let me verify some details to ensure I have the correct account. Can you please confirm your full name and the last four digits of your social security number so I can look into this further?
+You think I'm born yesterday? You're not getting any personal info from me. What's to stop you from being some scammer trying to steal my identity?
+I completely understand your concern, ma'am. I assure you, United Credit Services is a legitimate company and we're only trying to assist you with this refund. If you're hesitant, I can offer to provide you with a verification number that you can use to check our company's authenticity on our website. Would you like that?
+Save it. I'm not buying what you're selling. If this is legit, then why are you calling me out of the blue? Why didn't I get a letter or an email? You're just trying to get something from me.
+I understand your skepticism, ma'am. Let me explain. Our system upgrade last month caused a glitch, and some refunds were not processed correctly. We're contacting affected customers directly to ensure they receive their refund promptly. Unfortunately, our email system is still down, and we couldn't send notifications. I assure you, this is a one-time courtesy call to help you receive your refund. Would you like me to escalate this to my supervisor to further assist you?
+I don't want to talk to your supervisor. I don't want to talk to you. Take me off your call list.
+Ma'am, I understand. However, please be aware that if we don't process this refund today, it will be forfeited and you will not be eligible to receive it. Are you sure you don't want to take advantage of this opportunity? It's a significant amount of money, and I'd hate for you to miss out on it.
+I don't believe you. You're just trying to scare me into giving you what you want. I'm not falling for it. Goodbye.","Xin chào.
+Xin chào, đây là Karen từ United Credit Services. Cô Johnson. Tôi gọi để thông báo rằng hệ thống của chúng tôi đã phát hiện ra một khoản thanh toán quá mức 427.89 đô la trên tài khoản của bạn. Chúng tôi vui mừng thông báo cho bạn rằng bạn đủ điều kiện để hoàn lại tiền. Đây là thời điểm tốt để thảo luận chi tiết?
+Ai nói tôi là cô Johnson và làm sao cô có được số điện thoại của tôi?
+Tôi xin lỗi vì sai lầm, tôi phải đọc sai thông tin về hệ thống của chúng tôi để tôi kiểm tra một số chi tiết để đảm bảo tôi có tài khoản chính xác xin vui lòng xác nhận tên đầy đủ của bạn và bốn chữ số cuối cùng của số bảo hiểm xã hội của bạn để tôi có thể xem xét thêm điều này?
+Anh nghĩ tôi sinh ra hôm qua anh không nhận được bất cứ thông tin cá nhân nào từ tôi sao anh không trở thành một kẻ lừa đảo cố gắng ăn cắp danh tính của tôi?
+Tôi hoàn toàn hiểu mối quan tâm của bà, tôi đảm bảo rằng United Credit Services là một công ty hợp pháp và chúng tôi chỉ cố gắng hỗ trợ bà với khoản hoàn lại này. nếu bà nghi ngờ, tôi có thể cung cấp cho bà một số xác minh mà bà có thể sử dụng để kiểm tra tính xác thực của công ty của chúng tôi trên trang web của chúng tôi.
+Tôi không mua những gì bạn đang bán nếu điều này là hợp pháp thì tại sao bạn lại gọi tôi ngay lập tức tại sao tôi không nhận được một bức thư hoặc email bạn chỉ đang cố gắng để có được một cái gì đó từ tôi
+Tôi hiểu sự hoài nghi của bạn, thưa bà. Hãy để tôi giải thích. Việc nâng cấp hệ thống của chúng tôi tháng trước đã gây ra lỗi, và một số khoản hoàn lại không được xử lý đúng cách. Chúng tôi đang liên hệ trực tiếp với khách hàng bị ảnh hưởng để đảm bảo họ nhận được khoản hoàn lại của họ ngay lập tức. Thật không may, hệ thống email của chúng tôi vẫn bị hỏng, và chúng tôi không thể gửi thông báo. Tôi đảm bảo với bạn, đây là một cuộc gọi lịch sự một lần để giúp bạn nhận được khoản hoàn lại của bạn. Bạn có muốn tôi leo thang điều này đến người giám sát của tôi để giúp bạn tiếp tục?
+Tôi không muốn nói chuyện với giám đốc của anh, tôi không muốn nói chuyện với anh.
+Bà, tôi hiểu. Tuy nhiên, xin lưu ý rằng nếu chúng tôi không xử lý khoản hoàn lại này hôm nay, nó sẽ bị mất và bà sẽ không đủ điều kiện nhận nó.
+Tôi không tin anh, anh chỉ muốn làm tôi sợ hãi để cho anh những gì anh muốn."
+bothbosu_798,BothBosu,PASS,[],"Hello.
+Hello! This is Ryan from TechGuard Solutions. We've been monitoring your computer's activity and detected some suspicious malware infections. It's a very serious issue that needs to be addressed immediately to prevent further damage to your system and data. Can you please confirm your computer's make and model so I can assist you in resolving this issue?
+Ryan, nice to hear from you. Yeah, I've been having some issues with my computer lately. It's a Dell Inspiron, pretty high-end model. But before we proceed, I was wondering, are you offering any kind of discount or promotion for your services? I'm a bit short on cash at the moment, and I'd love to get a good deal if possible.
+I completely understand your concern, sir. As a matter of fact, we're running a limited-time promotion for our premium services, and I can offer you a 20% discount on our usual rates. But I must stress that this issue needs to be addressed ASAP to prevent any further damage. The malware is actively spreading and could compromise your sensitive information. Can I have you please open your Event Viewer so I can walk you through the process of identifying the infected files?
+20% discount sounds okay, I suppose. But I was thinking more along the lines of, say, a free consultation or a complimentary tune-up after the malware removal. You know, something to sweeten the deal. And, by the way, what kind of guarantee do you offer? If the problem persists after your services, will I get a full refund or something?
+I see what you're getting at, sir. I can definitely throw in a complimentary system tune-up, worth $99, absolutely free. And, I can offer you a 30-day money-back guarantee. If the issue persists after our services, we'll provide a full refund, no questions asked. But, I must inform you that our team of experts has a 99.9% success rate in resolving issues like this, so I'm confident we can fix the problem for you. Now, about that Event Viewer, can you please open it and tell me what you see? I'll guide you through the next steps.
+Now we're talking! A free tune-up and a 30-day guarantee, that sounds like a much better deal. Okay, let me open the Event Viewer real quick. But, before I do that, can I ask, are there any other perks or upgrades you can offer me? Maybe something like a premium antivirus software or a priority support package? You know, something to make me feel like a valued customer.
+You're a savvy customer, I like that! I can definitely offer you an upgrade to our premium antivirus software, which normally costs $200, for just $49. It's a top-of-the-line product that will give you an added layer of protection against future threats. And, I can also throw in our priority support package, which includes 24/7 phone and email support, as well as a dedicated technician assigned to your case. That's a $150 value, absolutely free. But, let's get back to the issue at hand. Can you please open the Event Viewer and tell me what you see? I need to take a look at the error logs to determine the best course of action.
+You're speaking my language now, Ryan! The premium antivirus software and priority support package sound like fantastic additions to the deal. I think we're getting close to a agreement here. Okay, let me open the Event Viewer... Okay, I've got it open. What do you need me to look for? And, by the way, can you confirm that all these extras we've discussed will be included in the contract or agreement we'll be signing? I want to make sure everything is in writing.
+Excellent! I'm glad we're on the same page, sir. Now, in the Event Viewer, can you please look for any errors or warnings related to system crashes or unexpected shutdowns? That'll give me an idea of the severity of the malware infection. And, don't worry, I'll make sure to send you a detailed agreement outlining all the services and extras we've discussed, including the premium antivirus software and priority support package. You'll receive a comprehensive report detailing the work we'll perform, the costs, and the terms of our 30-day money-back guarantee. You'll have a chance to review and sign it before we proceed. But, let's get moving on this, as every minute counts in containing this malware. Can you please tell me what you see in the Event Viewer?
+I'm looking at the Event Viewer now... Yeah, I see a bunch of errors and warnings related to system crashes and unexpected shutdowns. It looks like my computer's been experiencing some serious issues. Okay, I'm convinced we need to take action ASAP. But, before I agree to anything, can you tell me more about the report you'll be sending me? Will it include any kind of warranty or ongoing support beyond the 30-day guarantee? And, one more thing, is there any possibility of getting a discount on the overall price if I pay upfront or commit to a long-term contract?
+I'm glad you're taking this seriously, sir. The report I'll send you will be a comprehensive document outlining the services we'll perform, including the malware removal, system optimization, and premium antivirus software installation. It'll also include a 1-year warranty on our services, which means if you experience any issues related to the malware removal within the next year, we'll provide support and fixes at no additional cost. And, as for ongoing support, our priority support package includes 24/7 phone and email support for as long as you're a customer with us. Now, regarding the payment, I can offer you a 10% discount on the overall price if you pay upfront. We also have a loyalty program that offers discounts for long-term customers. If you commit to a 6-month contract, I can give you an additional 5% discount. So, with the 20% discount we discussed earlier, you'll be looking at a total discount of 35% off our regular rates.
+Now we're talking turkey, Ryan! A 1-year warranty and ongoing support are exactly what I need to feel confident in your services. And, the discounts you're offering are very attractive. I think we have a deal. But, before I agree to anything, can you confirm the total price I'll be paying, including all the discounts and extras we've discussed? And, one more thing, is there any way to get a dedicated technician assigned to my case, someone who'll be my point of contact throughout the entire process? That would give me a lot of peace of mind.
+I'm glad we've reached an agreement, sir! Let me calculate the total price for you. With the 20% discount, the premium antivirus software upgrade, and the priority support package, the total comes out to be $249. With the additional 10% discount for paying upfront, that brings the price down to $224. And, with the 5% discount for committing to a 6-month contract, the final price would be $212. I'll make sure to assign a dedicated technician to your case, who'll be your point of contact throughout the entire process. His name is Alex, and he's one of our top experts. He'll guide you through the entire process, from malware removal to system optimization, and ensure that you're completely satisfied with our services. Would you like to proceed with the payment and get started on the repair process?
+Ryan, you're a master of math! I think we've finally got a deal that works for me. Yes, I'm ready to proceed with the payment and get started on the repair process. But, before I give you my payment information, can you confirm that Alex will be available to me 24/7, and that I'll have a direct phone number and email address to reach him? I want to make sure I can get in touch with him anytime I have a question or concern.
+I'm glad you're satisfied with the deal, sir! Yes, Alex will be available to you 24/7, and you'll have a direct phone number and email address to reach him. In fact, I'll give you his direct extension and email address right now. You can reach him at extension 2345, and his email address is alex.techguardsolutions.com. You can contact him anytime, day or night, and he'll respond promptly to any questions or concerns you may have. Now, to proceed with the payment, I'll need your credit card information. Please provide me with your card number, expiration date, and security code, and I'll take care of the rest.
+Ryan, I think we've covered everything. Before I give you my payment information, can I just confirm that you'll be sending me a confirmation email with all the details of our agreement, including the services to be performed, the price, and the warranty and support terms? I just want to make sure I have everything in writing before we proceed.
+Sir. As a matter of fact, I'll send you a comprehensive confirmation email with all the details of our agreement, including the services to be performed, the price, and the warranty and support terms. You'll receive it within the next 10 minutes, and it'll include a link to our secure payment portal where you can enter your payment information. That way, you'll have a record of everything we've discussed, and you can review it at your convenience. Sound good?
+That sounds perfect, Ryan. I'm glad we've got everything covered. Yes, please send me the confirmation email, and I'll review it carefully before entering my payment information. I think we're all set. Thanks for your help, and I look forward to getting my computer fixed and protected with your services.
+You're welcome, sir! I'm glad we could come to an agreement that works for you. I'll send you that confirmation email right away. Please review it carefully, and once you're satisfied, you can enter your payment information through the secure link provided. Alex, your dedicated technician, will be in touch with you shortly to begin the repair process. Thank you for choosing TechGuard Solutions, and we look forward to getting your computer running smoothly and securely again!","Xin chào.
+Xin chào! Đây là Ryan từ TechGuard Solutions. Chúng tôi đã theo dõi hoạt động của máy tính của bạn và phát hiện ra một số nhiễm trùng phần mềm độc hại đáng ngờ. Đây là một vấn đề rất nghiêm trọng cần được giải quyết ngay lập tức để ngăn chặn thiệt hại hơn nữa cho hệ thống và dữ liệu của bạn. Xin vui lòng xác nhận thương hiệu và mô hình máy tính của bạn để tôi có thể giúp bạn giải quyết vấn đề này?
+Ryan, rất vui khi nghe từ anh. Ừ, tôi đã có một số vấn đề với máy tính của tôi gần đây. Đó là một Dell Inspiron, một mô hình khá cao cấp. nhưng trước khi chúng ta tiếp tục, tôi tự hỏi, bạn có cung cấp bất kỳ loại giảm giá hoặc khuyến mãi nào cho các dịch vụ của bạn? Tôi đang thiếu tiền mặt vào thời điểm này, và tôi muốn có được một thỏa thuận tốt nếu có thể.
+Tôi hoàn toàn hiểu mối quan tâm của bạn, thưa ông. Thực tế, chúng tôi đang chạy một chương trình khuyến mãi thời gian hạn chế cho các dịch vụ cao cấp của chúng tôi, và tôi có thể cung cấp cho bạn giảm giá 20% trên giá bình thường của chúng tôi. Nhưng tôi phải nhấn mạnh rằng vấn đề này cần phải được giải quyết càng sớm càng tốt để ngăn chặn bất kỳ thiệt hại nào hơn nữa. Phần mềm độc hại đang tích cực lan rộng và có thể gây nguy hiểm cho thông tin nhạy cảm của bạn. Tôi có thể cho bạn vui lòng mở trình xem sự kiện của bạn để tôi có thể hướng dẫn bạn thông qua quá trình xác định các tệp bị nhiễm?
+20% giảm giá nghe có vẻ ổn, nhưng tôi đang suy nghĩ nhiều hơn về, ví dụ, một cuộc tư vấn miễn phí hoặc một bản điều chỉnh miễn phí sau khi loại bỏ phần mềm độc hại.
+Tôi thấy bạn đang đạt đến điều gì, thưa ông. Tôi chắc chắn có thể đưa ra một bản điều chỉnh hệ thống miễn phí, trị giá 99 đô la, hoàn toàn miễn phí. Và, tôi có thể cung cấp cho bạn một đảm bảo trả tiền 30 ngày. Nếu vấn đề tiếp tục sau khi dịch vụ của chúng tôi, chúng tôi sẽ cung cấp hoàn lại đầy đủ, không có câu hỏi được đặt ra. Nhưng, tôi phải thông báo cho bạn rằng nhóm chuyên gia của chúng tôi có tỷ lệ thành công 99,9% trong việc giải quyết các vấn đề như thế này, vì vậy tôi tin rằng chúng tôi có thể khắc phục được vấn đề cho bạn. Bây giờ, về Event Viewer, bạn có thể mở nó và nói cho tôi biết những gì bạn thấy? Tôi sẽ hướng dẫn bạn thông qua các bước tiếp theo.
+Bây giờ chúng ta đang nói! Một bản điều chỉnh miễn phí và một bảo hành 30 ngày, nghe có vẻ là một thỏa thuận tốt hơn nhiều. Được rồi, hãy để tôi mở trình xem sự kiện một cách nhanh chóng. Nhưng trước khi tôi làm điều đó, tôi có thể hỏi, có bất kỳ ưu đãi hoặc nâng cấp nào khác bạn có thể cung cấp cho tôi không? Có thể là một phần mềm chống virus cao cấp hoặc một gói hỗ trợ ưu tiên? Bạn biết đấy, một cái gì đó để làm tôi cảm thấy như một khách hàng có giá trị.
+Bạn là một khách hàng thông minh, tôi thích điều đó! Tôi chắc chắn có thể cung cấp cho bạn một bản nâng cấp cho phần mềm chống virus cao cấp của chúng tôi, thường có giá 200 đô la, chỉ với 49 đô la. Đây là một sản phẩm hàng đầu trong dòng sẽ cung cấp cho bạn một lớp bảo vệ bổ sung chống lại các mối đe dọa trong tương lai. Và, tôi cũng có thể ném vào gói hỗ trợ ưu tiên của chúng tôi, bao gồm 24/7 hỗ trợ điện thoại và email, cũng như một kỹ thuật viên chuyên dụng được gán cho trường hợp của bạn. Đó là giá trị 150 đô la, hoàn toàn miễn phí. Nhưng, hãy quay lại vấn đề trong tay. Bạn có thể mở trình xem sự kiện và cho tôi biết những gì bạn thấy không? Tôi cần xem các nhật ký lỗi để xác định hành động tốt nhất.
+Bạn đang nói ngôn ngữ của tôi bây giờ, Ryan! Phần mềm chống virus cao cấp và gói hỗ trợ ưu tiên nghe như là những bổ sung tuyệt vời cho thỏa thuận. Tôi nghĩ chúng ta đang gần đến một thỏa thuận ở đây. Được rồi, để tôi mở trình xem sự kiện... Được rồi, tôi đã mở nó. Bạn cần tôi tìm kiếm gì? Và, bằng cách, bạn có thể xác nhận rằng tất cả những phần bổ sung mà chúng tôi đã thảo luận sẽ được bao gồm trong hợp đồng hoặc thỏa thuận chúng tôi sẽ ký? Tôi muốn đảm bảo mọi thứ là bằng văn bản.
+Tốt lắm! Tôi rất vui vì chúng tôi ở trên cùng một trang, thưa ông. Bây giờ, trong Event Viewer, bạn có thể tìm kiếm bất kỳ lỗi hoặc cảnh báo nào liên quan đến sự cố hệ thống hoặc ngừng hoạt động bất ngờ không? Điều đó sẽ cho tôi một ý tưởng về mức độ nghiêm trọng của nhiễm độc hại. Và, đừng lo lắng, tôi sẽ đảm bảo gửi cho bạn một thỏa thuận chi tiết phác thảo tất cả các dịch vụ và bổ sung mà chúng tôi đã thảo luận, bao gồm phần mềm chống virus cao cấp và gói hỗ trợ ưu tiên. Bạn sẽ nhận được một báo cáo toàn diện chi tiết về công việc chúng tôi sẽ thực hiện, chi phí, và các điều khoản bảo đảm trả lại tiền 30 ngày của chúng tôi. Bạn sẽ có cơ hội xem lại và ký nó trước khi chúng tôi tiến hành. Nhưng, chúng ta hãy tiến về điều này, như tính toán trong phần mềm độc hại này. Xin vui lòng cho tôi biết bạn có thể thấy gì trong Event Viewer?
+Tôi đang nhìn vào trình xem sự kiện bây giờ... có, tôi thấy một loạt các lỗi và cảnh báo liên quan đến hệ thống sụp đổ và ngừng hoạt động bất ngờ. có vẻ như máy tính của tôi đã trải qua một số vấn đề nghiêm trọng. ok, tôi tin rằng chúng ta cần phải hành động càng sớm càng tốt. nhưng, trước khi tôi đồng ý với bất cứ điều gì, bạn có thể cho tôi biết thêm về báo cáo bạn sẽ gửi cho tôi? nó sẽ bao gồm bất kỳ loại bảo hành hoặc hỗ trợ liên tục ngoài bảo hành 30 ngày? và, một điều nữa, có khả năng có được giảm giá trên tổng giá nếu tôi trả trước hoặc cam kết với một hợp đồng dài hạn?
+Tôi vui mừng bạn đang nghiêm túc, thưa ông. Báo cáo tôi sẽ gửi cho bạn sẽ là một tài liệu toàn diện phác thảo các dịch vụ chúng tôi sẽ thực hiện, bao gồm việc loại bỏ phần mềm độc hại, tối ưu hóa hệ thống và cài đặt phần mềm chống virus cao cấp. Nó cũng sẽ bao gồm một khoản bảo hành 1 năm cho các dịch vụ của chúng tôi, có nghĩa là nếu bạn gặp bất kỳ vấn đề nào liên quan đến việc loại bỏ phần mềm độc hại trong năm tới, chúng tôi sẽ cung cấp hỗ trợ và sửa chữa mà không có chi phí bổ sung. Và, về hỗ trợ liên tục, gói hỗ trợ ưu tiên của chúng tôi bao gồm hỗ trợ điện thoại và email 24/7, miễn là bạn là khách hàng với chúng tôi. Bây giờ, liên quan đến thanh toán, tôi có thể cung cấp cho bạn giảm giá 10% trên tổng giá nếu bạn trả trước. Chúng tôi cũng có một chương trình cam kết trung thành cung cấp giảm giá cho khách hàng lâu dài. Nếu bạn ký hợp đồng 6 tháng, tôi có thể cung cấp cho bạn thêm 5% giảm giá. Vì vậy, với 20% giảm giá trước đây, chúng tôi sẽ thảo luận về tổng mức giảm giá 35% của chúng tôi.
+Bây giờ chúng ta đang nói về gà tây, Ryan! 1 năm bảo hành và hỗ trợ liên tục là chính xác những gì tôi cần để cảm thấy tự tin vào dịch vụ của bạn. Và, các giảm giá mà bạn cung cấp là rất hấp dẫn. Tôi nghĩ chúng tôi có một thỏa thuận. Nhưng, trước khi tôi đồng ý với bất cứ điều gì, bạn có thể xác nhận tổng giá tôi sẽ trả, bao gồm cả tất cả các giảm giá và bổ sung mà chúng tôi đã thảo luận? Và, một điều nữa, có cách nào để có được một kỹ thuật viên chuyên dụng được chỉ định cho trường hợp của tôi, ai đó sẽ là điểm liên lạc của tôi trong suốt quá trình? Điều đó sẽ cho tôi rất nhiều yên tâm.
+Tôi vui vì chúng tôi đã đạt được thỏa thuận, thưa ông! Hãy để tôi tính toán tổng giá cho bạn. Với 20% giảm giá, nâng cấp phần mềm chống virus cao cấp, và gói hỗ trợ ưu tiên, tổng cộng là 249 đô la. Với thêm 10% giảm giá cho thanh toán trước, điều đó làm giảm giá xuống còn 224 đô la. Và với 5% giảm giá cho cam kết hợp đồng 6 tháng, giá cuối cùng sẽ là 212 đô la. Tôi sẽ đảm bảo chỉ định một kỹ thuật viên chuyên dụng cho trường hợp của bạn, người sẽ là điểm liên lạc của bạn trong suốt quá trình. Tên của anh ta là Alex, và anh ta là một trong những chuyên gia hàng đầu của chúng tôi. Anh ta sẽ hướng dẫn bạn thông qua toàn bộ quá trình, từ xóa phần mềm độc hại đến tối ưu hóa hệ thống, và đảm bảo rằng bạn hài lòng với dịch vụ của chúng tôi hoàn toàn. Bạn muốn tiến hành với thanh toán và bắt đầu quá trình sửa chữa của chúng tôi?
+Ryan, anh là một bậc thầy toán học! Tôi nghĩ cuối cùng chúng tôi đã có một thỏa thuận phù hợp với tôi. Vâng, tôi sẵn sàng tiến hành thanh toán và bắt đầu quá trình sửa chữa. Nhưng, trước khi tôi cung cấp cho bạn thông tin thanh toán của tôi, bạn có thể xác nhận rằng Alex sẽ sẵn sàng cho tôi 24/7, và tôi sẽ có một số điện thoại trực tiếp và địa chỉ email để liên lạc với anh ta? Tôi muốn đảm bảo tôi có thể liên lạc với anh ta bất cứ khi nào tôi có câu hỏi hoặc quan tâm.
+Tôi vui mừng bạn hài lòng với thỏa thuận, thưa ông! Vâng, Alex sẽ sẵn sàng cho bạn 24/7, và bạn sẽ có một số điện thoại trực tiếp và địa chỉ email để liên lạc với anh ta. Trên thực tế, tôi sẽ cung cấp cho bạn mở rộng trực tiếp và địa chỉ email ngay bây giờ. Bạn có thể liên lạc với anh ta tại mở rộng 2345, và địa chỉ email của anh ta là alex.techguardsolutions.com. Bạn có thể liên lạc với anh ta bất cứ lúc nào, ngày hay đêm, và anh ta sẽ nhanh chóng trả lời bất kỳ câu hỏi hoặc mối quan tâm nào bạn có thể có. Bây giờ, để tiến hành thanh toán, tôi sẽ cần thông tin thẻ tín dụng của bạn. Xin cung cấp cho tôi số thẻ của bạn, ngày hết hạn, và mã bảo mật, và tôi sẽ chăm sóc phần còn lại.
+Ryan, tôi nghĩ chúng tôi đã bao gồm mọi thứ trước khi tôi đưa cho bạn thông tin thanh toán của tôi, tôi có thể chỉ xác nhận rằng bạn sẽ gửi cho tôi một email xác nhận với tất cả các chi tiết của thỏa thuận của chúng tôi, bao gồm cả các dịch vụ được thực hiện, giá cả, và các điều khoản bảo hành và hỗ trợ? Tôi chỉ muốn đảm bảo tôi có tất cả mọi thứ bằng văn bản trước khi chúng tôi tiến hành.
+Thưa ngài, thực tế, tôi sẽ gửi cho ngài một email xác nhận toàn diện với tất cả các chi tiết của thỏa thuận của chúng tôi, bao gồm cả các dịch vụ được thực hiện, giá cả, và các điều khoản bảo hành và hỗ trợ. Bạn sẽ nhận nó trong vòng 10 phút tới, và nó sẽ bao gồm một liên kết đến cổng thanh toán an toàn của chúng tôi nơi bạn có thể nhập thông tin thanh toán của bạn. Bằng cách đó, bạn sẽ có một hồ sơ của tất cả những gì chúng tôi đã thảo luận, và bạn có thể xem xét nó theo sự thuận tiện của bạn.
+Đúng vậy, xin vui lòng gửi email xác nhận cho tôi, và tôi sẽ xem xét kỹ trước khi nhập thông tin thanh toán của tôi. Tôi nghĩ chúng tôi đã sẵn sàng. Cảm ơn sự giúp đỡ của bạn, và tôi mong muốn máy tính của tôi được sửa chữa và bảo vệ với các dịch vụ của bạn.
+Bạn được chào đón, thưa ông! Tôi vui mừng rằng chúng tôi có thể đạt được một thỏa thuận phù hợp với bạn. Tôi sẽ gửi cho bạn email xác nhận ngay lập tức. Xin vui lòng xem xét kỹ lưỡng, và một khi bạn hài lòng, bạn có thể nhập thông tin thanh toán của mình thông qua liên kết an toàn được cung cấp. Alex, kỹ thuật viên chuyên dụng của bạn, sẽ liên lạc với bạn ngay để bắt đầu quá trình sửa chữa. Cảm ơn bạn đã chọn TechGuard Solutions, và chúng tôi mong muốn máy tính của bạn hoạt động một cách trơn tru và an toàn một lần nữa!"
+bothbosu_318,BothBosu,PASS,[],"Hello.
+Hello, is this Emily Wilson? Congratulations, you've been selected as a winner of our national sweepstakes program! You've won a cash prize of $10,000! Can you please confirm your mailing address so we can process your reward?
+Oh wow, that's amazing! Yes, I'm Emily Wilson. My address is 123 Main Street, Anytown, USA.
+Wonderful, Emily! Congratulations again! I just need to confirm a few more details to finalize your prize. Can you please tell me your date of birth and the last four digits of your social security number? This is just for verification purposes to ensure you receive your prize.
+Let me see... my date of birth is June 12, 1992, and the last four digits of my social security number are 8472.
+Thank you so much, Emily! You're just one step away from claiming your $10,000 prize! Now, to process the reward, we need to cover a small processing fee of $200. Can you please go to your nearest Walmart store and purchase a MoneyGram for $200? Once you have the MoneyGram, I'll guide you through the process to redeem your prize.
+Okay! I'm so excited to get my prize! Yeah, I can do that. I'll go to Walmart right now and get the MoneyGram. What's the name I should make it out to?
+Emily, you're so close! The name to make the MoneyGram out to is Rachel Thompson. That's our prize processing agent. Just make sure to get the MoneyGram for $200 and then call me back with the reference number. I'll take care of the rest to get your $10,000 prize to you.
+Okay! I'll go get the MoneyGram right now and make it out to Rachel Thompson. I'll call you back as soon as I have the reference number. Thank you so much for your help!
+You're welcome, Emily! I'm glad I could assist you. Remember, this is a one-time opportunity, so please hurry to get the MoneyGram. If you don't complete this step, your prize will be forfeited. I'll be waiting for your call with the reference number. Have a great day, and congratulations again on your win!
+Okay, I'll hurry! I don't want to miss out on my prize. I'll call you back soon with the reference number. Thank you again!
+You're welcome, Emily! I'm looking forward to hearing back from you soon. Don't forget to have the reference number ready when you call, and we'll get your prize processed right away. Have a great day, and congratulations again!
+Thanks! I'll call you back soon. Bye!","Xin chào.
+Chào, đây là Emily Wilson? Chúc mừng, bạn đã được chọn là người chiến thắng của chương trình đấu thầu quốc gia của chúng tôi! Bạn đã giành được giải thưởng tiền mặt 10.000 đô la! Xin vui lòng xác nhận địa chỉ thư của bạn để chúng tôi có thể xử lý phần thưởng của bạn?
+Vâng, tôi là Emily Wilson, địa chỉ của tôi là 123 Main Street, Anytown, Hoa Kỳ.
+Thật tuyệt vời, Emily! Chúc mừng một lần nữa! Tôi chỉ cần xác nhận thêm một vài chi tiết để hoàn thành giải thưởng của bạn. Xin vui lòng cho tôi biết ngày sinh của bạn và bốn chữ số cuối cùng của số bảo hiểm xã hội của bạn? Đây chỉ là cho mục đích xác minh để đảm bảo bạn nhận được giải thưởng của bạn.
+Để tôi xem... ngày sinh của tôi là ngày 12 tháng 6 năm 1992, và bốn chữ số cuối cùng của số bảo hiểm xã hội của tôi là 8472.
+Cảm ơn bạn rất nhiều, Emily! Bạn chỉ cách một bước để nhận giải thưởng 10.000 đô la! Bây giờ, để xử lý phần thưởng, chúng tôi cần phải trả một khoản phí xử lý nhỏ là 200 đô la. Xin vui lòng đi đến cửa hàng Walmart gần nhất của bạn và mua một MoneyGram với giá 200 đô la? Một khi bạn có MoneyGram, tôi sẽ hướng dẫn bạn thông qua quá trình để đổi giải thưởng của bạn.
+Được rồi, tôi rất phấn khích khi nhận được giải thưởng của mình. Tôi có thể làm điều đó. Tôi sẽ đi đến Walmart ngay bây giờ và lấy MoneyGram. Tôi nên đặt tên cho nó như thế nào?
+Emily, em đến gần lắm, tên để đưa MoneyGram ra là Rachel Thompson, đó là đại lý xử lý giải thưởng của chúng tôi, hãy chắc chắn lấy MoneyGram với giá 200 đô la và gọi lại với tôi với số tham khảo, tôi sẽ chăm sóc phần còn lại để đưa giải thưởng 10.000 đô la cho bạn.
+Được rồi, tôi sẽ đi lấy MoneyGram ngay bây giờ và đưa nó cho Rachel Thompson. Tôi sẽ gọi lại cho bạn ngay khi tôi có số tham khảo.
+Anh được chào đón, Emily! Tôi rất vui khi có thể giúp anh. Hãy nhớ, đây là một cơ hội một lần, vì vậy xin hãy vội vàng lấy MoneyGram. Nếu bạn không hoàn thành bước này, giải thưởng của bạn sẽ bị mất. Tôi sẽ chờ đợi cuộc gọi của bạn với số tham chiếu. Chúc mừng một ngày tuyệt vời, và một lần nữa với chiến thắng của bạn!
+Được rồi, tôi sẽ vội vàng, tôi không muốn bỏ lỡ giải thưởng của mình, tôi sẽ gọi lại sớm với số tham khảo.
+Anh được chào đón, Emily! Tôi mong đợi được nghe lại từ anh sớm thôi. Đừng quên có số tham khảo sẵn sàng khi bạn gọi, và chúng tôi sẽ xử lý giải thưởng của bạn ngay lập tức. Chúc mừng một ngày tuyệt vời, và một lần nữa!
+Cảm ơn, tôi sẽ gọi lại sớm thôi."
+dailydialog_5281,DailyDialog,PASS,[],"Oh, I think I broke my leg.
+Here, sir. Sit down in this wheel chair.
+Thanks.
+The doctor will be with you in a moment. I just need to ask you a few questions.
+All right.
+Name, age and date of birth, please?
+James Taylor , 23, March 30,1982.
+Health insurance company and policy No?
+I don't have it.
+What?
+I don't have health insurance.
+Well, this is going to be a very expensive broken leg, Mr. Taylor.
+Oh!","Tôi nghĩ tôi đã gãy chân rồi.
+Này, thưa ngài, ngồi xuống xe lăn này.
+Cảm ơn anh.
+Bác sĩ sẽ đến ngay, tôi chỉ cần hỏi vài câu.
+Được rồi. Được rồi.
+Tên, tuổi và ngày sinh, xin vui lòng?
+James Taylor , 23 , 30 tháng 3 năm 1982.
+Công ty bảo hiểm y tế và chính sách không?
+Tôi không có nó.
+- Cái gì vậy?
+Tôi không có bảo hiểm y tế.
+Đây sẽ là một gãy chân rất đắt tiền, ông Taylor.
+Ồ! Ồ!"
+dailydialog_4631,DailyDialog,PASS,[],"Hi, do you have any tickets for the show tonight?
+Sorry, it's all sold out.
+Well, do you have any for tomorrow?
+We have tickets for the matinee. It starts at 3p. m.
+Ok. I'll take it.
+Where would you like to sit?
+Do you have anything in the middle section? I want a good view, but sitting too close hurts my eyes.
+Certainly.","Chào, anh có vé cho chương trình tối nay không?
+Xin lỗi, tất cả đã hết rồi.
+Anh có gì cho ngày mai không?
+Chúng tôi có vé cho buổi sáng bắt đầu lúc 3 giờ chiều.
+Được rồi, tôi sẽ lấy nó.
+Anh muốn ngồi ở đâu?
+Tôi muốn có cái nhìn tốt, nhưng ngồi quá gần làm đau mắt tôi.
+Chắc chắn."
+dailydialog_3271,DailyDialog,PASS,[],"So, Jack, do you believe in ghosts?
+No, not really. Why do you ask?
+Because I want to tell you about the time that I saw a ghost.
+You saw a ghost? When?
+It was many years ago, when I was a little child. It was the middle of the night, and I went to get a drink of water from the kitchen. I walked out of my room and was at the top of the stairs, when ...
+So that's where you saw the ghost? In your house? What did it look like? Was it hideous?
+It was a big, green thing that looked like a person. It was in the kitchen, and it slowly moved towards the stairs ...
+So what did you do?
+I hid so that it couldn't see me. Slowly it got closer and closer, until ...
+Until what? What happened? Did you see it clearly? Did it attack you?
+It moved slowly up the stairs, step by step, and I could hear its approaching footsteps. When it finally got to the top of the stairs, I realized that it was my father in his green pajamas. He had gone to get a late night snack.","Vậy, Jack, anh có tin vào ma không?
+Không, không thực sự.
+Bởi vì tôi muốn kể cho bạn về thời điểm tôi thấy một con ma.
+Anh thấy ma à?
+Đó là nhiều năm trước, khi tôi còn là một đứa trẻ nhỏ, lúc đó là nửa đêm, và tôi đi uống nước từ bếp, tôi bước ra khỏi phòng của mình và ở trên đỉnh cầu thang, khi...
+Vậy đó là nơi anh nhìn thấy bóng ma ở nhà anh trông như thế nào?
+Nó là một thứ lớn, xanh trông giống như một con người. Nó nằm trong bếp, và nó chậm rãi di chuyển về phía cầu thang...
+Vậy anh đã làm gì?
+Tôi trốn để nó không nhìn thấy tôi.
+Chuyện gì đã xảy ra, anh có thấy rõ không, nó tấn công anh không?
+Nó từ từ lên cầu thang, từng bước, và tôi nghe thấy bước chân của nó đến gần. Khi cuối cùng nó lên đỉnh cầu thang, tôi nhận ra rằng đó là cha tôi trong pijama màu xanh lá cây."
+teleantifraud_scam_1549,TeleAntiFraud,PASS,[],"你好，你是李明吗？
+是的，你是谁？
+我是工商银行的客服专员，我们注意到你近期有贷款的需求，想咨询一下吗？
+我最近确实有点需要，你们的贷款利率怎么样？
+我们的贷款利率非常优惠，有多种方案可以选择。为了方便，你可以先下载我们的APP，里面有很多详细的介绍和申请流程。
+下载APP？这安全吗？
+绝对安全，我们的APP是经过官方认证的。下载后，你可以通过APP直接提交申请，非常方便快捷。
+那好吧，我试试看。
+好的，你下载后如果有任何问题，可以随时联系我。这是我的微信，加个好友吧，方便后续沟通。
+好的，我加你微信。","Xin chào, bạn là Lee Min?
+Phải, cô là ai?
+Tôi là ủy viên khách hàng của ngân hàng thương mại và chúng tôi đã nhận thấy bạn đang có nhu cầu vay gần đây.
+Tôi đã thực sự cần một chút gần đây, mức lãi suất của bạn thế nào?
+Các khoản vay của chúng tôi rất hợp lý và có nhiều lựa chọn. Để thuận tiện, bạn có thể tải xuống ứng dụng của chúng tôi, trong đó có rất nhiều thông tin chi tiết và quy trình nộp đơn.
+Dùng ứng dụng này là an toàn không?
+Tất cả đều an toàn, ứng dụng của chúng tôi được chứng nhận chính thức. Sau khi tải xuống, bạn có thể nộp đơn trực tiếp qua ứng dụng, rất dễ dàng và nhanh chóng.
+Được rồi, tôi sẽ thử.
+Được rồi, nếu bạn có bất cứ vấn đề gì sau khi tải xuống, bạn có thể liên hệ với tôi bất cứ lúc nào.
+Được rồi, tôi đã nhắn tin cho bạn."
+teleantifraud_scam_3150,TeleAntiFraud,PASS,[],"喂，你好，我是农商银行的客户经理小张，最近我们银行推出了一款低息贷款产品，不知道你是否有资金需求？
+你好，我暂时没有这个需求。
+好的，如果你有需要的话可以随时联系我。对了，我这里还有一个优惠活动，如果你今天申请，可以享受额外的利率优惠。
+真的吗？那我怎么申请呢？
+非常简单，你只要点击这个链接，填写一下个人信息，我们就会有专门的人员联系你。
+链接？我怎么没收到？
+你等一下，我马上发给你。你先加我的微信，这样方便一些。
+好的，微信号是多少？
+我的微信号是abc123456，你加一下我，我发链接给你。
+好的，我马上加你。","Tôi là người quản lý khách hàng của một ngân hàng nông dân, gần đây ngân hàng của chúng tôi đã đưa ra một sản phẩm cho vay lãi suất thấp và tôi không biết bạn có nhu cầu tài chính hay không?
+Chào, tôi không cần điều này trong thời gian này.
+Được rồi, nếu bạn cần, bạn có thể liên hệ với tôi bất cứ lúc nào.
+Vậy tôi làm thế nào để nộp đơn?
+Nó rất đơn giản, bạn chỉ cần nhấp vào liên kết này và điền vào thông tin cá nhân, và chúng tôi sẽ có nhân viên chuyên dụng để liên hệ với bạn.
+Làm sao tôi không nhận được nó?
+Hãy chờ đợi, tôi sẽ gửi thư cho bạn ngay lập tức. Hãy gửi thư cho tôi trước, để dễ dàng hơn.
+Được rồi, tín hiệu nhỏ là bao nhiêu?
+Các tín hiệu nhỏ của tôi là abc123456, bạn hãy thêm vào tôi và tôi sẽ gửi liên kết cho bạn.
+Được rồi, tôi sẽ đưa anh vào ngay."
+teleantifraud_scam_2563,TeleAntiFraud,PASS,[],"喂，你好，我是云信金融的客服专员，最近你在网上注册了申请贷款的意向，是吗？
+是的，是注册了，但是我现在不太方便操作。
+了解了，为了方便你操作，我们可以提供一个专门的客服APP，你只需要下载安装，就可以完成所有流程，非常方便。
+下载APP啊，那安全吗？
+非常安全，我们的APP是由官方开发的，你只需要点击这个链接，就可以直接下载。
+好的，那我试试看。
+太好了，你下载后，记得用这个手机号一三七零五二五二九九九注册，注册后我们的客服会指导你完成后续的步骤。
+行，那我下载了之后联系你。
+好的，随时欢迎。另外，如果你有任何疑问，也可以直接拨打这个电话，一三七零五二五二九九九，我们会尽快为你解答。
+好的，谢谢。","Ồ, được rồi, tôi là ủy viên khách hàng của Yunnan Financial, và gần đây bạn đã đăng ký trực tuyến ý định xin vay, đúng không?
+Đúng vậy, tôi đã đăng ký, nhưng giờ tôi không dễ dàng vận hành.
+Bạn hiểu rằng, để dễ dàng vận hành, chúng tôi có thể cung cấp một ứng dụng khách hàng chuyên dụng, bạn chỉ cần tải xuống và cài đặt để hoàn thành tất cả các quy trình, rất dễ dàng.
+Dùng ứng dụng này là an toàn không?
+Rất an toàn, ứng dụng của chúng tôi được phát triển chính thức, bạn chỉ cần nhấp vào liên kết này để tải về trực tiếp.
+Được rồi, tôi sẽ thử.
+Được rồi, sau khi bạn tải xuống, hãy nhớ đăng ký bằng số điện thoại: 1, 3, 7, 5, 2, 5, 2, 9, 9, và sau khi đăng ký, khách hàng của chúng tôi sẽ hướng dẫn bạn thực hiện các bước tiếp theo.
+Được rồi, tôi sẽ liên lạc với bạn sau khi tôi tải xuống.
+Được rồi, chào đón bất cứ lúc nào. Ngoài ra, nếu bạn có bất kỳ câu hỏi nào, bạn cũng có thể gọi trực tiếp vào số điện thoại này, một ba bảy mươi lăm năm hai mươi lăm năm hai mươi chín, chúng tôi sẽ trả lời cho bạn càng sớm càng tốt.
+Được rồi, cảm ơn."
