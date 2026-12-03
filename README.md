@@ -218,4 +218,4 @@ Các tệp model và dữ liệu hội thoại không được tạo sẵn trong
 
 ## Giấy phép (License)
 
-Dự án phục vụ mục đích nghiên cứu học thuật và đồ án tốt nghiệp. Vui lòng trích dẫn nguồn nếu sử dụng lại mã nguồn hoặc cấu trúc bộ dữ liệu.
+Dự án phục vụ mục đích nghiên cứu học thuật và đồ án tốt nghiệp. Vui lòng trích dẫn nguồn nếu sử dụng lại mã nguồn hoặc cấu trúc bộ dữ liệu...

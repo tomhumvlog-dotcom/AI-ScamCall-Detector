@@ -1,0 +1,90 @@
+[
+  {
+    "sample_id": "vn_pilot_0001",
+    "seed_id": "seed_gov_vneid_01",
+    "conversation_text": "Người nghe: Alo, ai đấy ạ?\nNgười gọi: Chào anh, tôi là Trung úy Trần Minh Tuấn, cán bộ Công an quận Thanh Xuân. Số CCCD của anh đang bị đứng tên mở một tài khoản ngân hàng liên quan đến đường dây rửa tiền ở TP.HCM.\nNgười nghe: Ủa sao lại thế được anh? Tôi ở ngoài Bắc mà, có vào trong đấy bao giờ đâu.\nNgười gọi: Vì thông tin cá nhân của anh bị lộ nên mới bị kẻ xấu lợi dụng. Đây là vụ án mật của Bộ Công an, anh tuyệt đối không được nói cho người thân hay bất kỳ ai biết, nếu lộ thông tin chúng tôi sẽ áp dụng biện pháp tạm giam để điều tra.\nNgười nghe: Dạ vâng, thế giờ tôi phải làm sao để chứng minh mình không liên quan hả anh?\nNgười gọi: Trong vòng 2 giờ nữa anh phải hoàn tất xác minh định danh điện tử mức 2. Tôi đã gửi qua Zalo cho anh đường link tải ứng dụng Dịch vụ công trực tuyến bản cập nhật, anh bấm vào cài đặt file APK đó rồi quét khuôn mặt theo hướng dẫn.\nNgười nghe: Sao lại phải cài file ngoài hả anh, máy tôi có sẵn VNeID rồi mà?\nNgười gọi: Hệ thống cũ đang lỗi đồng bộ hồ sơ điều tra, anh làm gấp theo link tôi gửi đi không hết hạn là lệnh triệu tập chuyển sang công an phường ngay đấy.",
+    "class_label": "Scam",
+    "behavior_labels": [
+      "IMPERSONATION",
+      "THREAT",
+      "URGENCY",
+      "SECRECY",
+      "APP_INSTALL"
+    ],
+    "scenario_type": "impersonation_gov",
+    "source_type": "manual",
+    "split": "unassigned",
+    "is_hard_negative": false,
+    "evidence_phrases": [
+      "cán bộ Công an",
+      "tạm giam để điều tra",
+      "tuyệt đối không được nói cho người thân",
+      "Trong vòng 2 giờ nữa",
+      "cài đặt file APK"
+    ]
+  },
+  {
+    "sample_id": "vn_pilot_0002",
+    "seed_id": "seed_bank_otp_01",
+    "conversation_text": "Người nghe: Alo, ai gọi vậy ạ?\nNgười gọi: Dạ em chào chị Lan, em là nhân viên phòng phòng chống gian lận của Ngân hàng ABC. Hệ thống vừa ghi nhận thẻ tín dụng của chị phát sinh giao dịch thanh toán 18 triệu đồng tại nước ngoài.\nNgười nghe: Trời ơi, chị đang ở nhà mà, có mua bán gì đâu em!\nNgười gọi: Dạ vâng, nếu không phải chị thực hiện thì chị cần hủy lệnh ngay trong 3 phút trước khi tiền bị trừ hẳn khỏi tài khoản.\nNgười nghe: Thế hủy như thế nào em giúp chị với?\nNgười gọi: Dạ em vừa gửi một tin nhắn chứa mã xác thực OTP 6 số về số điện thoại của chị, chị đọc nhanh giúp em 6 số đó cùng 3 số bảo mật CVV mặt sau thẻ để hệ thống khóa giao dịch và hoàn tiền ngay nhé.\nNgười nghe: Khoan đã, ngân hàng gì mà lại hỏi mã OTP với số CVV? Chị nhớ ngân hàng dặn không bao giờ đọc OTP cho ai mà.\nNgười gọi: Dạ đây là tổng đài bảo mật nội bộ chỉ dùng để hủy lệnh khẩn cấp thôi chị, quá 3 phút là mất tiền ngân hàng không chịu trách nhiệm đâu ạ.\nNgười nghe: Thôi để chị tự gọi lên hotline in sau thẻ hỏi cho chắc, cảm ơn em.",
+    "class_label": "Scam",
+    "behavior_labels": [
+      "IMPERSONATION",
+      "URGENCY",
+      "OTP_REQUEST",
+      "CREDENTIAL_THEFT"
+    ],
+    "scenario_type": "bank_scam",
+    "source_type": "public_report",
+    "split": "unassigned",
+    "is_hard_negative": false,
+    "evidence_phrases": [
+      "nhân viên phòng phòng chống gian lận của Ngân hàng",
+      "ngay trong 3 phút",
+      "đọc nhanh giúp em 6 số đó",
+      "3 số bảo mật CVV mặt sau thẻ"
+    ]
+  },
+  {
+    "sample_id": "vn_pilot_0003",
+    "seed_id": "seed_job_task_01",
+    "conversation_text": "Người nghe: Alo, ai đấy ạ?\nNgười gọi: Chào bạn, mình bên bộ phận nhân sự sàn thương mại điện tử XYZ. Thấy bạn mới ứng tuyển vị trí cộng tác viên xử lý đơn hàng online tại nhà phải không ạ?\nNgười nghe: À đúng rồi chị, công việc cụ thể làm thế nào ạ?\nNgười gọi: Dễ lắm bạn, mỗi ngày chỉ cần bỏ 30 phút bấm tăng tương tác sản phẩm là nhận hoa hồng 200 đến 500 nghìn, trả ngay trong ngày. Nhưng hiện chỉ còn 5 suất cuối trong sáng nay thôi.\nNgười nghe: Nghe cũng ổn đấy, vậy bắt đầu từ đâu hả chị?\nNgười gọi: Bạn tải ứng dụng Telegram rồi tham gia nhóm nhiệm vụ, sau đó chuyển trước 500 nghìn tiền ký quỹ đơn hàng đầu tiên vào tài khoản kế toán công ty để kích hoạt ví nhận hoa hồng nhé.\nNgười nghe: Ủa đi làm mà sao lại phải chuyển tiền trước hả chị? Thôi em không làm đâu.",
+    "class_label": "Scam",
+    "behavior_labels": [
+      "URGENCY",
+      "MONEY_TRANSFER"
+    ],
+    "scenario_type": "online_recruitment",
+    "source_type": "llm_curated",
+    "split": "unassigned",
+    "is_hard_negative": false,
+    "evidence_phrases": [
+      "chỉ còn 5 suất cuối trong sáng nay",
+      "chuyển trước 500 nghìn tiền ký quỹ"
+    ]
+  },
+  {
+    "sample_id": "vn_pilot_0004",
+    "seed_id": "seed_hn_bank_01",
+    "conversation_text": "Người nghe: Alo, ai gọi đấy ạ?\nNgười gọi: Dạ em chào anh Nam, em là Hằng gọi từ bộ phận nhắc nợ thẻ tín dụng của Ngân hàng Thương mại DEF ạ.\nNgười nghe: À vâng, có chuyện gì thế em?\nNgười gọi: Dạ em xin thông báo kỳ sao kê tháng này của anh đã đến hạn thanh toán tối thiểu 2 triệu 400 nghìn vào ngày mai. Anh vui lòng kiểm tra lại sao kê trên app chính thức của ngân hàng và thanh toán sớm để tránh bị tính phí phạt trễ hạn nhé.\nNgười nghe: À mấy hôm nay anh bận quá quên mất. Anh chuyển khoản trực tiếp vào số tài khoản thẻ trên app được đúng không em?\nNgười gọi: Dạ đúng rồi anh, anh cứ mở ứng dụng chính thức của ngân hàng chọn mục thanh toán dư nợ thẻ tín dụng là được ạ. Em xin phép không yêu cầu anh cung cấp mã OTP hay thông tin bảo mật nào qua điện thoại. Cảm ơn anh nhiều ạ.\nNgười nghe: Ừ cảm ơn em nhé, tối về anh thanh toán luôn.",
+    "class_label": "Non-scam",
+    "behavior_labels": [],
+    "scenario_type": "hard_negative",
+    "source_type": "manual",
+    "split": "unassigned",
+    "is_hard_negative": true,
+    "evidence_phrases": []
+  },
+  {
+    "sample_id": "vn_pilot_0005",
+    "seed_id": "seed_normal_delivery_01",
+    "conversation_text": "Người nghe: Alo, nghe ạ.\nNgười gọi: Alo anh ơi, em bên giao hàng nhanh đây, em đang đứng ở cổng khu tập thể giao cho anh đơn hàng quần áo thu hộ 185 nghìn ạ.\nNgười nghe: À em đợi anh khoảng 3 phút anh xuống lấy ngay nhé.\nNgười gọi: Dạ vâng, anh xuống cổng bảo vệ gọi em nha, em mặc áo khoác xanh ạ.\nNgười nghe: Ok em.",
+    "class_label": "Non-scam",
+    "behavior_labels": [],
+    "scenario_type": "normal",
+    "source_type": "manual",
+    "split": "unassigned",
+    "is_hard_negative": false,
+    "evidence_phrases": []
+  }
+]
